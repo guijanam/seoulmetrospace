@@ -16,7 +16,7 @@ A modern web starter kit built with Next.js, Tailwind CSS, and Shadcn UI. Clone 
 
 ```bash
 # Clone a specific template
-git clone -b template/saas <repo-url> my-project
+git clone -b template/saas https://github.com/guijanam/starter_kit.git my-project
 cd my-project
 npm install
 npm run dev
@@ -25,7 +25,7 @@ npm run dev
 Or clone the base starter kit:
 
 ```bash
-git clone <repo-url> my-project
+git clone https://github.com/guijanam/starter_kit.git my-project
 ```
 
 ## Tech Stack
